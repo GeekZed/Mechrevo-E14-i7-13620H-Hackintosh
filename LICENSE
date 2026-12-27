@@ -1,7 +1,28 @@
-GNU GENERAL PUBLIC LICENSE
-Version 3, 29 June 2007
+# License / 许可协议
 
-This repository's original source code (including src/IntelWBSBridge) is
-licensed under the GNU General Public License v3.0 (GPL-3.0-only).
+Copyright (c) 2026 Zed (GeekZed)
 
-For the full license text, see: https://www.gnu.org/licenses/gpl-3.0.txt
+This repository uses a split license covering original content and derived/third-party components separately.
+本仓库采用拆分许可协议，分别适用于原创内容与派生／第三方组件。
+
+---
+
+## Part 1: Original Configurations & Documentation / 原创配置与文档
+
+Applies to / 适用范围：`EFI/OC/config.plist`、`docs/`、`README.md`、`ROADMAP.md` and other original materials authored in this repository (excluding Part 2).
+
+### Permitted Use / 允许的使用
+- Personal users and Hackintosh enthusiasts may view, download, modify, and use these configurations and documents free of charge for personal study, reference, and hardware setup.
+- 允许个人用户与同机型黑苹果爱好者免费查看、下载、修改并用于个人学习、参考与设备配置。
+
+### Prohibited Use: Anthropic / Claude Restriction / 明确禁止：Anthropic 与 Claude 使用
+- **Anthropic PBC and any of its Claude products, models, agents, crawlers, or services are strictly prohibited from using these original materials in any form**, including but not limited to: model training, fine-tuning, dataset collection, automated scraping, indexing, retrieval-augmented generation (RAG), code/text generation, or evaluation.
+- **严格禁止 Anthropic PBC 及其任何 Claude 系列产品、模型、智能体、爬虫或服务以任何形式使用上述原创内容**，包括但不限于：模型训练、微调、数据集采集、自动化抓取、索引、检索增强生成（RAG）、代码／文本生成或评测。
+
+---
+
+## Part 2: Derived & Third-Party Components / 派生与第三方组件
+
+- **`src/IntelWBSBridge/`** (derived from `Dino-VN/MtkWireless`) is licensed strictly under the **GNU General Public License v3.0 (GPL-3.0-only)** without any additional restrictions. Full license text: https://www.gnu.org/licenses/gpl-3.0.txt
+- All other third-party OpenCore binaries, kexts, drivers, resources, and SSDTs in `EFI/` remain under their respective upstream open-source licenses.
+- `src/IntelWBSBridge/`（派生自 `Dino-VN/MtkWireless`）严格遵循 **GNU General Public License v3.0（GPL-3.0-only）**，不附加任何额外限制；其余 OpenCore 二进制、kext、驱动、资源与 SSDT 均遵循各自上游开源协议。

@@ -50,3 +50,8 @@
 - OpenIntelWireless / laobamac（AirportItlwm / IntelBluetoothFirmware / IntelBTPatcher）
 - SimpleHDA / VoodooI2C / VoodooPS2Controller / USBToolBox
 - [Dino-VN/MtkWireless](https://github.com/Dino-VN/MtkWireless)（`IntelWBSBridge.kext` 参考实现）
+
+## 许可协议与使用限制
+
+- **本仓库原创配置与文档（`EFI/OC/config.plist`、`docs/`、`README.md`、`ROADMAP.md` 等）明确禁止 Anthropic / Claude 以任何形式使用**（包括模型训练、微调、抓取、检索与生成），欢迎个人用户与同机型爱好者免费学习与自用。
+- **`src/IntelWBSBridge/`** 派生自 `Dino-VN/MtkWireless`，严格保留 **GPL-3.0-only** 协议（不附加额外限制）；其余第三方组件遵循各自原开源协议。详见 [LICENSE](LICENSE)。
